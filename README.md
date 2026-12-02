@@ -1,12 +1,6 @@
 # LangExtract4J
 LangExtract4J is a Java library for [langextract](https://github.com/google/langextract).
 
-## For example:
-Arjun joined Microsoft in 2023.
-We want the LLM to identify information such as a person's name, a
-company, and a year, and return them in a structured format that Java
-code can use.
-
 ## How the pipeline works
 What each step does
 1. TextChunker: Splits a large document into smaller pieces and
